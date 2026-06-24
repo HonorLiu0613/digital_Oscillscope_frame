@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-通道配置数据类
+通道、触发、显示配置数据类
 """
 from dataclasses import dataclass, field
 from typing import Tuple

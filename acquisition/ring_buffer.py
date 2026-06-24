@@ -2,10 +2,8 @@
 """
 线程安全的环形缓存
 
-解决「前后图像交叉」问题的关键：
-- 数据始终按时间戳排序
-- 缓冲区回绕时正确处理连续性
-- get_view() 返回的时间窗口数据保证单调递增
+多通道时序数据的固定大小缓冲区，支持单点和批量写入。
+缓冲区满后自动回绕，get_view() 按时间窗口提取数据。
 """
 import threading
 import numpy as np
@@ -28,7 +26,7 @@ class RingBuffer:
         self._generation = 0            # 数据变更计数器
 
     def push(self, timestamp: float, values: list):
-        """写入一个采样点（DAQ 线程调用）"""
+        """写入一个采样点"""
         with self._lock:
             idx = self._write_cursor
             self._timestamps[idx] = timestamp

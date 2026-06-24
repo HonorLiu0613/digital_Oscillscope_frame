@@ -1,14 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-触发系统
+触发检测
 
-支持：
-- 边沿触发（上升沿/下降沿）
-- 脉宽触发（大于/小于指定时长）
-- 斜率触发（dV/dt 超过阈值）
-- 三种模式：Auto / Normal / Single
-- 预触发/后触发比例控制
-- 触发抑制（holdoff）
+支持边沿、脉宽、斜率三种触发类型，
+以及 Auto / Normal / Single 三种触发模式。
 """
 import numpy as np
 from dataclasses import dataclass

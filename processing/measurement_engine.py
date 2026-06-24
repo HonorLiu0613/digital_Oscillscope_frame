@@ -2,10 +2,8 @@
 """
 测量引擎
 
-功能：
-1. 双十字光标测量：时间差、幅值差、频率、峰峰值
-2. 自动参数测量：最大值、最小值、平均值、有效值(RMS)、
-   峰峰值、频率、周期、占空比
+光标测量（时间差、幅值差）和自动参数测量
+（Vmax/Vmin/Vavg/VRMS/Vpp/频率/周期/占空比/上升下降时间）。
 """
 import numpy as np
 from dataclasses import dataclass, field

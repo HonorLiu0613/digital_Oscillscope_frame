@@ -2,12 +2,11 @@
 """
 示波器核心绘图组件
 
-基于 pyqtgraph 原生 GraphicsView 渲染架构：
-- 自定义 ViewBox：鼠标缩放/平移/双击/右键菜单
-- 自定义 AxisItem：轴区域滚轮/拖拽
-- 多通道波形渲染（降采样 + 视口裁剪）
-- 触发线、光标线叠加
-- 通道标签（可拖拽调整垂直偏移）
+基于 pyqtgraph GraphicsView，包含：
+- 自定义 ViewBox（缩放/平移/右键菜单）
+- 自定义坐标轴（滚轮缩放/拖拽平移）
+- 多通道波形渲染 + 降采样 + 视口裁剪
+- 触发线、光标线
 """
 import time
 import numpy as np
